@@ -1,9 +1,23 @@
-BranchFlow: Surface Branch Generator is a Blender add-on for filling curved mesh surfaces with organic branches. It suits architectural visualization, such as branch ceilings, feature walls and decorative structures.
+# BranchFlow: Surface Branch Generator
 
-Features
+A Blender add-on for filling curved mesh surfaces with organic branches. It suits architectural visualization, such as branch ceilings, feature walls and decorative structures.
 
-Generate branches that follow the selected surface Control direction from the current view or with drawn alignment guides Create ring and mixed branch patterns Adjust branch diameter, spacing, overlap and subdivision Add taper, bend, bark relief and thickness variation Preview before applying
+## Features
 
-Requirements: Blender 4.2 or later
+- Generate branches that follow the selected surface
+- Control direction from the current view or with drawn alignment guides
+- Create ring and mixed branch patterns
+- Adjust branch diameter, spacing, overlap and subdivision
+- Add taper, bend, bark relief and thickness variation
+- Preview before applying
 
-Installation: Download BranchFlow.zip. In Blender, go to Edit > Preferences > Add-ons, choose Install from Disk, and select the zip. Enable the add-on, then open the BranchFlow tab in the 3D Viewport sidebar.
+## Requirements
+
+Blender 4.2 or later
+
+## Installation
+
+1. Download `BranchFlow.py`.
+2. In Blender, go to **Edit > Preferences > Add-ons**.
+3. Open the drop-down menu at the top right, choose **Install from Disk**, and select the file.
+4. Enable the add-on, then open the **BranchFlow** tab in the 3D Viewport sidebar.
